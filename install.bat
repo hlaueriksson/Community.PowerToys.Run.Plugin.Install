@@ -4,6 +4,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "iex (Get-Content -Li
 exit /b
 #>
 
+# The polyglot header above acts like a shebang, handing execution to PowerShell when run as a batch file
 
 $ErrorActionPreference = 'Stop'
 

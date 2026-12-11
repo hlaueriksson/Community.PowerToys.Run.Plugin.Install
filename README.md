@@ -30,7 +30,7 @@ Then:
 2. Restart PowerToys
 
 <a href='install.bat'>
-   <img src="https://img.shields.io/badge/Install-teal?&logo=gnubash&logoColor=white" height="58" alt="Installer">
+   <img src="https://img.shields.io/badge/Install-teal?&logo=gnubash&logoColor=white" width="200" alt="Installer">
 </a>
 
 ## Usage
