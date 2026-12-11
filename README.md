@@ -32,6 +32,9 @@ Then:
 <a href='install.bat'>
    <img src="https://img.shields.io/badge/Install-teal?&logo=gnubash&logoColor=white" width="200" alt="Installer">
 </a>
+<!-- 
+After merge use href=https://downgit.github.io/#/home?url=https://github.com/hlaueriksson/Community.PowerToys.Run.Plugin.Install/blob/main/install.bat 
+-->
 
 ## Usage
 
